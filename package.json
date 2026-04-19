@@ -1,0 +1,41 @@
+{
+  "name": "business-hours-widget",
+  "version": "0.1.0",
+  "description": "An animated business hours widget for React. Timezone-aware, zero dependencies.",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc --emitDeclarationOnly --outDir dist"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@vitejs/plugin-react": "^4",
+    "typescript": "^5",
+    "vite": "^5",
+    "vite-plugin-dts": "^3"
+  },
+  "keywords": ["react", "business-hours", "widget", "timezone", "clock"],
+  "author": "Ezekiel Adewumi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aaezekiel/business-hours-widget"
+  },
+  "homepage": "https://aaezekiel.co/notes/business-hours-widget"
+}
