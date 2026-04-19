@@ -30,6 +30,11 @@ import { BusinessHours } from 'business-hours-widget'
 />
 ```
 
+
+https://github.com/user-attachments/assets/7be33abd-b912-45ed-b295-bc5a69fe4046
+
+
+
 ## Props
 
 | Prop | Type | Required | Description |
